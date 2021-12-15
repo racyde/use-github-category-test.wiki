@@ -1,8 +1,9 @@
 <details markdown="1">
-<summary>접기/펼치기</summary>
+<summary>내 깃허브</summary>
 
 <!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
-마크다운 펼쳐보기 테스트
+
+- 내 깃헙 주소: <https://github.com/racyde/>
 
 </details>
 
